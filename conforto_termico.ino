@@ -1,3 +1,29 @@
+/**
+ *
+ * @file monitoramento_ambiental.ino
+ * @brief Programa que monitora a temperatura, a umidade e a luminosidade
+ * do ambiente utilizando os sensores DHT22 e LDR, acionando LEDs conforme
+ * as condições identificadas.
+ * @author Samuel da Cruz Adami
+ * @date 01/12/2026
+ * @version 1.0.0
+ *==============================================================================
+ * @section DESCRIPTION
+ * 1 - Inicializa o sensor DHT22 e configura os pinos dos componentes.
+ * 2 - Realiza a leitura da luminosidade através do sensor LDR.
+ * 3 - Realiza a leitura da temperatura e da umidade através do sensor DHT22.
+ * 4 - Exibe os valores dos sensores no monitor serial.
+ * 5 - Verifica se ocorreu algum erro na leitura do sensor DHT22.
+ * 6 - Acende o LED verde quando as condições ambientais estão adequadas.
+ * 7 - Acende o LED amarelo quando os valores indicam situação de atenção.
+ * 8 - Acende o LED vermelho quando são identificadas condições críticas.
+ *
+ * @section HARDWARE
+ * O sistema utiliza um Arduino, um sensor DHT22, um sensor LDR, três LEDs
+ * (verde, amarelo e vermelho) e um buzzer.
+ *
+ */
+
 #include <DHT.h> // Inclui a biblioteca responsável pelo funcionamento do sensor DHT
 
 // Define os pinos utilizados pelos componentes
