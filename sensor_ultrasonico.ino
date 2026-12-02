@@ -1,3 +1,28 @@
+/**
+ *
+ * @file sensor_ultrassonico.ino
+ * @brief Programa que utiliza um sensor ultrassônico para medir a distância
+ * de objetos e apresentar o resultado em centímetros no monitor serial.
+ * @author Samuel da Cruz Adami
+ * @date 02/12/2026
+ * @version 1.0.0
+ *==============================================================================
+ * @section DESCRIPTION
+ * 1 - Define os pinos TRIG e ECHO do sensor ultrassônico.
+ * 2 - Configura o pino TRIG como saída e o pino ECHO como entrada.
+ * 3 - Inicia a comunicação serial com velocidade de 9600 bits por segundo.
+ * 4 - Envia um pulso pelo pino TRIG para iniciar a medição.
+ * 5 - Utiliza a função pulseIn() para medir a duração do sinal recebido pelo ECHO.
+ * 6 - Chama a função calcularDistancia() para converter a duração em distância.
+ * 7 - Calcula a distância em centímetros utilizando a velocidade do som.
+ * 8 - Exibe o resultado da distância no monitor serial.
+ *
+ * @section HARDWARE
+ * O sistema utiliza um Arduino e um sensor ultrassônico HC-SR04,
+ * conectado aos pinos digitais 12 (TRIG) e 13 (ECHO).
+ *
+ */
+
 // Define o pino TRIG como o pino digital 12
 #define TRIG 12
 
